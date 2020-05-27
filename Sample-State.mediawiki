@@ -58,20 +58,28 @@
         spotIds: [8,9]       
       },
     },
-    Reservations: {
+    Bookings: {
       2: {
+        startDate: 04/10/2019,
+        endDate: 04/17/2019,
         spotId: 1,
         guestId: 3
       },
       3: {
+        startDate: 11/20/2018,
+        endDate: 12/04/2018,
         spotId: 5,
         guestId: 22
       },
       4: {
+        startDate: 02/17/2020,
+        endDate: 03/02/2020,
         spotId: 8,
         guestId: 24
       },
       5: {
+        startDate: 08/04/2019,
+        endDate: 08/22/2019,
         spotId: 9,
         guestId: 24
       }
