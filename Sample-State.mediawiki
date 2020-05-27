@@ -1,0 +1,108 @@
+{
+  entities: {
+    Spots: {
+      1: {
+        id: 1,
+        price: 300,
+        description: "Private Studio apartment in the WV-Street Level",
+        address: "438 West 23rd Street  New York, NY 10011",
+        city: New York,
+        country: USA,
+        hostId: 7,
+      },
+      5: {
+        id: 5, 
+        price: 100,
+        description: "Hudson Yards Duplex with private patio",
+        address: "35 Hudson Yards  Manhattan, NY 10001",
+        city: New York,
+        country: USA,
+        hostId: 8
+      },
+      12: {
+        id: 12, 
+        price: 28,
+        description: "Historic Building Apartment Overlooking Independence Square",
+        address: "Sofiivska St.,t 1/2, Kyiv (Kiev) 01001 Ukraine",
+        city: Kyiv,
+        country: Ukraine,
+        hostId: 9
+      },
+      22: {
+        id: 22, 
+        price: 450,
+        description: "Elite Royal Suit 2+1BR",
+        address: "1 Sheikh Mohammed bin Rashid Blvd",
+        city: Dubai,
+        country: United Arab Emirates,
+        hostId: 10
+      }
+    },
+    users: {
+      3: {
+        id: 3,
+        name: "Andrew Mazok",
+        email: "andrewm@gmail.com",
+        spotIds: [1]       
+      },
+      17: {
+        id: 17,
+        name: "Jason Statham",
+        email: "jasonstatham@aol.com",
+        spotIds: [22]       
+      },
+      24: {
+        id: 24,
+        name: "Jessica Smith",
+        email: "ilovecoding@yahoo.com",
+        spotIds: [8,9]       
+      },
+    },
+    Reservations: {
+      2: {
+        spotId: 1,
+        guestId: 3
+      },
+      3: {
+        spotId: 5,
+        guestId: 22
+      },
+      4: {
+        spotId: 8,
+        guestId: 24
+      },
+      5: {
+        spotId: 9,
+        guestId: 24
+      }
+    },
+   Reviews: {
+      7: {
+        spotId: 1,
+        authorId: 3,
+        rating: 4,
+        body: "Excellent place! Highly recommended"
+      },
+      9: {
+        spotId: 5,
+        rating: 5,
+        authorId: 17,
+        body: "Very nice and modern, especially for the price"
+      },
+      14: {
+        spotId: 12,
+        rating: 4,
+        authorId: 9,
+        body: "Great location. Nice clean apartment. Plenty of room."
+      }
+    },
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    reservationForm: ["check-in and checkout can't be blank"],
+  },
+  session: { currentUserId: 12 }
+}
