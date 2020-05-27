@@ -23,6 +23,8 @@
 |   address   |  string   |          not null         |
 |     city    |   string  |          not null         |
 |   country   |   string  |          not null         |
+|   longitude   |   float  |          not null         |
+|   latitude   |   float  |          not null         |
 |   host_id   |  integer  | not null/ indexed/ foreign key |
 |  created_at |  datetime |          not null         |
 |  updated_at |  datetime |          not null         |
