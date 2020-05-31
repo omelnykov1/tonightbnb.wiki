@@ -10,14 +10,14 @@
 * `/`
   * `Main(index) page`
 * `/login`
-  * `SessionForm`
+  * `sessionForm`
 * `/signup`
-  * `SessionForm`
+  * `sessionForm`
 * `users/:user_id`
-  * `ProfileComponent`
+  * `profileComponent`
 * `spots`/new
-   * `SpotForm`
+   * `spotForm`
 * `spots/:spot_id` 
-  * `SpotShow`
+  * `spotShow`
 * `spots/:spot_id/edit`
-  * `SpotForm`
+  * `spotForm`
