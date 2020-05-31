@@ -10,8 +10,8 @@
 ## **spots**
 * GET  `/api/spots` - returns relevant list of spots
 * GET  `/api/spots/:id` - returns spot page
-* POST  `/api/post` - creates a spot
-* PATCH  `/api/chirps/:id` - edit a spot
+* POST  `/api/spots` - creates a spot
+* PATCH  `/api/spots/:id` - edit a spot
 * DELETE  `/api/spot/:id` - delete spot
 ## **reviews**
 * GET  `/api/spots/:spot_id/reviews` - returns all reviews for the current spot
