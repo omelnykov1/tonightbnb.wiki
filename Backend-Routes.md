@@ -12,7 +12,6 @@
 * GET  `/api/spots/:id` - returns spot page
 * POST  `/api/spots` - creates a spot
 * PATCH  `/api/spots/:id` - edit a spot
-* DELETE  `/api/spot/:id` - delete spot
 ## **reviews**
 * GET  `/api/spots/:spot_id/reviews` - returns all reviews for the current spot
 * POST  `/api/spots/:spot_id` - creates review 
