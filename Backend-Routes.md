@@ -15,4 +15,3 @@
 ## **reviews**
 * GET  `/api/spots/:spot_id/reviews` - returns all reviews for the current spot
 * POST  `/api/spots/:spot_id` - creates review 
-* DELETE  `/api/spots/:spot_id/reviews/:review_id` - deletes review
