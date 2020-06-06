@@ -37,8 +37,8 @@
 |   column name  | data type |             details            |
 |:--------------:|:---------:|:------------------------------:|
 |       id       |  integer  |      not null/ primary key     |
-|  check_in_date |  datetime |            not null            |
-| check_out_date |  datetime |            not null            |
+|  start_date |  datetime |            not null            |
+| end_date |  datetime |            not null            |
 |   num_guests   |  integer  |            not null            |
 |    guest_id    |  integer  | not null/ indexed/ foreign key |
 |     spot_id    |  integer  | not null/ indexed/ foreign key |
